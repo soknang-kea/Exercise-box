@@ -1,0 +1,8 @@
+.box{
+    border-radius: 20px;
+    height: 300px;
+    width: 300px;
+    background-color: tomato;
+    margin: 50px 100px;
+    box-shadow: 15px 15px lightgray;
+}
